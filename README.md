@@ -12,7 +12,7 @@ game engines, programming languages and simulations.
 
 #### Earlier projects
 
-- **[NOS](https://github.com/nldk/NOS)**: a hobby OS with a UEFI loader, ring 3, syscalls and ext2/FAT32 (no longer developed)
+- **[NOS](https://github.com/nldk/NOS)**: a hobby OS with a two-stage bootloader in assembly and a C kernel with interrupts, a heap, ring 3 and syscalls (no longer developed)
 - **[npl](https://github.com/nldk/npl)** and **[NIS](https://github.com/nldk/NIS)**: my first interpreted language, and an assembler with a bytecode VM (Rust)
 - **[NGE](https://github.com/nldk/NGE)**: a 2D game engine on SDL2
 - **[MinecraftServerManager](https://github.com/nldk/MinecraftServerManager)**: run Minecraft servers from a web UI
